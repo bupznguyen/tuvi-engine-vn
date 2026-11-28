@@ -1,5 +1,7 @@
 # Lớp lịch Việt Nam cho an sao — bước 1
 
+[![CI](https://github.com/bupznguyen/tuvi-engine-vn/actions/workflows/ci.yml/badge.svg)](https://github.com/bupznguyen/tuvi-engine-vn/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](./LICENSE)
+
 Ngày thực hiện: 28/10/2026. Trạng thái: bản nghiên cứu chạy cục bộ, chưa gắn vào website.
 
 ## Đã hoàn thành ở bước này
