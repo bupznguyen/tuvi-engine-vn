@@ -1,0 +1,13 @@
+{
+  "name": "tuvi-engine-vn",
+  "version": "0.1.0",
+  "description": "Vietnamese UTC+7 lunar calendar core (1924-2100) and non-invasive iztro adapter with 64,649-day roundtrip verification.",
+  "main": "calendar.cjs",
+  "scripts": {
+    "test": "node test.cjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "iztro": "2.6.2"
+  }
+}

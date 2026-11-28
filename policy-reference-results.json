@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "cases": 1206,
+  "boundaryCases": 112,
+  "independentMajorStarComparisons": 16884,
+  "ziweiDayCucTableCases": 150,
+  "reference": {
+    "repository": "https://github.com/doanguyen/lasotuvi",
+    "commit": "ace8379a3ea033674e8a9096f5b98a9e2041eace",
+    "license": "MIT",
+    "input": "Normalized Vietnamese lunar date; placement compared independently, normalization checked separately."
+  },
+  "policies": {
+    "dayBoundary": [
+      "midnight",
+      "zi-start"
+    ],
+    "leapRule": [
+      "same-month",
+      "split-15"
+    ]
+  },
+  "differences": [],
+  "notVerified": [
+    "Minor/auxiliary star placements",
+    "Brightness tables",
+    "Tứ Hóa rules",
+    "Fortune periods",
+    "Consensus of all schools"
+  ],
+  "productionChanged": false
+}
